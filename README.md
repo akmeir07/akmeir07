@@ -13,7 +13,7 @@ Statistics and Data Science student at **SDU University** (Almaty, Kazakhstan, 2
 | [company-revenue-eda](https://github.com/akmeir07/company-revenue-eda) | What drives a company's yearly revenue? | EDA, log transforms, correlation, variance inflation factor |
 | [graduate-jobs-logistic-regression](https://github.com/akmeir07/graduate-jobs-logistic-regression) | Will a graduate get a job related to their studies? | Logistic regression, cross-validation, bootstrap |
 | [climate-disasters-eda](https://github.com/akmeir07/climate-disasters-eda) | What drives the economic cost of climate disasters? | EDA, data quality checks, Plotly |
-| [recipe-data-analysis](https://github.com/akmeir07/recipe-data-analysis) | What makes people like and save recipes online? | Web scraping, hypothesis testing, machine learning, NLP |
+| [recipe-data-analysis](https://github.com/akmeir07/recipe-data-analysis) | What makes people like and save recipes online? (team project, my part: machine learning) | Web scraping, hypothesis testing, machine learning, NLP |
 | [university-ranking-analysis](https://github.com/akmeir07/university-ranking-analysis) | What drives global university rankings? (team project) | Selenium, ANOVA, Random Forest |
 
 ## Skills
